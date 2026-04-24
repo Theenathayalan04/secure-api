@@ -20,3 +20,6 @@ API is hosted on Render.
 - Auth0
 - Appian
 - Render
+## Screenshot
+
+![Result](Oauth client secure api.png)
